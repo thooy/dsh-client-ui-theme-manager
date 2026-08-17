@@ -5,7 +5,7 @@
 背景图、暂停换肤——全部在浏览器内完成，**无需命令行、无需重启 dsh**。
 
 > 主题无关：内置 10 套风格 + 任意自定义配色；导入兼容 DreamSkin 主题包（.zip）。
-
+<img width="1279" height="589" alt="image" src="https://github.com/user-attachments/assets/9e247e59-c333-41f2-9ded-d37998d86512" />
 ## ✨ 功能
 
 | 功能 | 说明 |
@@ -19,6 +19,9 @@
 | 🔄 还原官方 | 跟随系统 + 清除记忆 |
 | 🩺 轻量体检 | 背景挂载类名失效时状态条会提示（dsh 升级后可能出现） |
 | ⚡ 零闪烁 | 刷新/重开页面主题即时生效，全程不出现官方浅色 |
+|  主题社区|https://dreamskin.cc/gallery|
+
+<img width="1141" height="888" alt="image" src="https://github.com/user-attachments/assets/86617fdf-b0a9-4da5-a33b-f53ba4151793" />
 
 ## 📦 安装
 
