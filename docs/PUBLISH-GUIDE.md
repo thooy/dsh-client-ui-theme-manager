@@ -35,7 +35,7 @@ git init
 git add .
 git commit -m "feat: dsh-client-ui-theme-manager v1.4.0"
 git branch -M main
-git remote add origin https://github.com/<你的用户名>/dsh-client-ui-theme-manager.git
+git remote add origin https://github.com/thooy/dsh-client-ui-theme-manager.git
 git push -u origin main
 ```
 

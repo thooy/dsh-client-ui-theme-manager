@@ -3,6 +3,7 @@ node_modules/
 *.zip
 *.tgz
 *.log
+release/
 
 # OS / editor
 .DS_Store
