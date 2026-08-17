@@ -1,0 +1,18 @@
+# dependencies / build artifacts
+node_modules/
+*.zip
+*.tgz
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local state (never ship)
+.state/
+themes-library/
+
+# local profile leftovers from development
+dev/*.local.*

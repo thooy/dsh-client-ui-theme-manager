@@ -1,0 +1,8 @@
+# dsh-client-ui-theme-manager bundle patch: registers the client plugin entry.
+# This enables NATIVE installation:
+#   dsh plugin --profile web add dsh-client-ui-theme-manager
+# (the package declares dsh.bundle, so `dsh plugin add` promotes it to the
+# profile's bundle layer; this patch then inserts the client entry).
+- insert:
+    - id: ui-theme-manager
+      name: 'dsh-client-ui-theme-manager'
